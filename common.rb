@@ -38,5 +38,5 @@ def benchmark
       yield
     end
 
-  puts "took #{"%.2f" % (res * 1000).round(2)}ms\n\n"
+  puts "took #{"%.2f" % (res * 1000)}ms\n\n"
 end
